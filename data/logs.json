@@ -1,0 +1,134 @@
+[
+  {
+    "timestamp": "2025-09-14T23:56:29.446478",
+    "level": "info",
+    "message": "SirHurt Pro Auto-Buyer v2.0 Premium initialized",
+    "source": "System"
+  },
+  {
+    "timestamp": "2025-09-14T23:56:29.455442",
+    "level": "info",
+    "message": "Discord monitoring started",
+    "source": "Discord"
+  },
+  {
+    "timestamp": "2025-09-14T23:56:29.473422",
+    "level": "success",
+    "message": "Loaded 0 orders from storage",
+    "source": "Data"
+  },
+  {
+    "timestamp": "2025-09-14T23:56:29.956860",
+    "level": "info",
+    "message": "Initializing browser...",
+    "source": "Browser"
+  },
+  {
+    "timestamp": "2025-09-14T23:56:31.376105",
+    "level": "success",
+    "message": "Stock updated: 0 → 41 ROBUX",
+    "source": "Discord"
+  },
+  {
+    "timestamp": "2025-09-14T23:56:48.100356",
+    "level": "success",
+    "message": "Browser initialized successfully",
+    "source": "Browser"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:01.396881",
+    "level": "debug",
+    "message": "Orders saved to storage",
+    "source": "Data"
+  },
+  {
+    "timestamp": "2025-09-15T00:00:01.913182",
+    "level": "success",
+    "message": "Order added for Dhena1624",
+    "source": "Orders"
+  },
+  {
+    "timestamp": "2025-09-15T00:05:01.867074",
+    "level": "success",
+    "message": "Stock updated: 41 → 755 ROBUX",
+    "source": "Discord"
+  },
+  {
+    "timestamp": "2025-09-15T00:05:01.995483",
+    "level": "info",
+    "message": "Processing Dhena1624: https://www.roblox.com/game-pass/801648306/test... (1 ROBUX)",
+    "source": "Processing"
+  },
+  {
+    "timestamp": "2025-09-15T00:06:00.532257",
+    "level": "success",
+    "message": "✓ Dhena1624: Sent 1 ROBUX for https://www.roblox.com/game-pass/801648306/test...",
+    "source": "Processing"
+  },
+  {
+    "timestamp": "2025-09-15T00:06:00.847492",
+    "level": "debug",
+    "message": "Orders saved to storage",
+    "source": "Data"
+  },
+  {
+    "timestamp": "2025-09-15T00:07:07.729281",
+    "level": "debug",
+    "message": "Orders saved to storage",
+    "source": "Data"
+  },
+  {
+    "timestamp": "2025-09-15T00:07:07.783797",
+    "level": "success",
+    "message": "Order duplicated for Dhena1624",
+    "source": "Orders"
+  },
+  {
+    "timestamp": "2025-09-15T00:07:18.545252",
+    "level": "debug",
+    "message": "Orders saved to storage",
+    "source": "Data"
+  },
+  {
+    "timestamp": "2025-09-15T00:07:18.609202",
+    "level": "info",
+    "message": "Order deleted for Dhena1624",
+    "source": "Orders"
+  },
+  {
+    "timestamp": "2025-09-15T00:07:24.018014",
+    "level": "debug",
+    "message": "Orders saved to storage",
+    "source": "Data"
+  },
+  {
+    "timestamp": "2025-09-15T00:07:24.071275",
+    "level": "success",
+    "message": "Order duplicated for Dhena1624",
+    "source": "Orders"
+  },
+  {
+    "timestamp": "2025-09-15T00:07:26.772508",
+    "level": "debug",
+    "message": "Orders saved to storage",
+    "source": "Data"
+  },
+  {
+    "timestamp": "2025-09-15T00:07:26.849714",
+    "level": "info",
+    "message": "Order deleted for Dhena1624",
+    "source": "Orders"
+  },
+  {
+    "timestamp": "2025-09-15T00:07:32.580378",
+    "level": "info",
+    "message": "Shutting down application...",
+    "source": "System"
+  },
+  {
+    "timestamp": "2025-09-15T00:07:38.332192",
+    "level": "debug",
+    "message": "Orders saved to storage",
+    "source": "Data"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "theme": "dark",
+  "window_size": "1600x1000",
+  "default_item_delay": 60,
+  "retry_max": 3,
+  "retry_backoff": 10,
+  "discord_token": "NzQ3ODA4OTk1MzMwMjI4Mjc0.GnqJuH.VAJk3I9Tv23CF3yj-nJXyHTh9HXfzIxOIZZ3xg",
+  "channel_id": "1364173983695765565",
+  "monitor_interval": 1.0
+}

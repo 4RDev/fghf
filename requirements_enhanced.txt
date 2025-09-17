@@ -1,0 +1,27 @@
+# SirHurt Enhanced Pro Requirements
+# Enhanced Discord Monitoring & Auto-Purchase System
+
+# Core GUI Framework
+customtkinter>=5.2.0
+
+# Browser Automation
+selenium>=4.15.0
+
+# HTTP Requests & API
+requests>=2.31.0
+
+# Image Processing & QR Codes
+Pillow>=10.0.0
+qrcode>=7.4.2
+
+# System Process Management
+psutil>=5.9.0
+
+# Desktop Notifications
+plyer>=2.1.0
+
+# Data Validation (optional)
+jsonschema>=4.19.0
+
+# Additional utilities
+python-dateutil>=2.8.2

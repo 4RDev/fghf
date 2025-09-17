@@ -1,0 +1,24 @@
+[
+  {
+    "id": "aa48d1db-6d53-402a-82ff-0d98391f6ddd",
+    "username": "Dhena1624",
+    "session_key": "BYPASS_DT8mH5PHJl9v",
+    "robux_key": "wTLjdycHE1yCMVz",
+    "status": "success",
+    "priority": 1,
+    "created_at": "2025-09-15T00:00:01.286020",
+    "total_sent": 1,
+    "retry_count": 0,
+    "items": [
+      {
+        "link": "https://www.roblox.com/game-pass/801648306/test",
+        "amount": 1,
+        "sent_amount": 1,
+        "status": "success",
+        "retry_count": 0,
+        "last_error": "",
+        "resend_count": 2
+      }
+    ]
+  }
+]

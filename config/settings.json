@@ -1,0 +1,32 @@
+{
+  "app": {
+    "title": "SirHurt Pro Auto-Buyer",
+    "version": "2.0.0",
+    "theme": "dark-blue",
+    "window_size": "1400x900",
+    "auto_save_interval": 5
+  },
+  "discord": {
+    "monitor_interval": 1.0,
+    "timeout": 5,
+    "retry_attempts": 3
+  },
+  "browser": {
+    "driver_path": "C:\\WebDrivers\\msedgedriver.exe",
+    "user_data_dir": "C:\\Users\\Ardhan P.K\\AppData\\Local\\Microsoft\\Edge\\User Data",
+    "profile_directory": "Default",
+    "page_load_timeout": 30,
+    "implicit_wait": 10
+  },
+  "processing": {
+    "default_delay": 60,
+    "max_retries": 3,
+    "retry_backoff": 2.0
+  },
+  "logging": {
+    "level": "INFO",
+    "max_file_size": 10485760,
+    "backup_count": 5,
+    "console_buffer_size": 1000
+  }
+}
